@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Project Website</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+    header {
+      background: #1e88e5;
+      padding: 15px 20px;
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    nav {
+      background: #0d47a1;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+    nav button {
+      background: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: bold;
+    }
+    section {
+      display: none;
+      padding: 20px;
+      animation: fade 0.5s;
+    }
+    #home { display: block; }
+
+    @keyframes fade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    .code {
+      background: #222;
+      color: #fff;
+      padding: 12px;
+      border-radius: 6px;
+      white-space: pre-wrap;
+      font-family: monospace;
+    }
+    footer {
+  background: #0d1117;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+  </style>
+</head>
+<body>
+
+<header>College Learning Portal</header>
+
+<nav>
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('python')">Python Tutorial</button>
+  <button onclick="showPage('java')">Java Tutorial</button>
+  <button onclick="showPage('departments')">Departments</button>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="card">
+    <h2>Welcome to the Learning Portal</h2>
+    <p>This website is created as a <b>college project</b>.  
+    Explore complete tutorials of Python and Java.</p>
+  </div>
+  <h2>What is Coding?</h2>
+  <p>Coding is the process of giving instructions to a computer using programming languages like Python, JavaScript, C, and more.</p>
+  <ul>
+    <li>Web Development</li>
+    <li>App Development</li>
+    <li>Artificial Intelligence</li>
+    <li>Cyber Security</li>
+  </ul>
+  <h1>Welcome to CodeMaster</h1>
+  <p>Your one-stop platform to learn Web Development, Programming & Technology.</p>
+  <a href="#courses" class="btn">Start Learning</a>
+
+  <h2>Learn Popular Coding Topics</h2>
+
+  <div class="card-container">
+    <div class="card">HTML Basics
+    <!DOCTYPE html>
+<html>
+<head>
+  <title>Basic HTML Page</title>
+</head>
+<body>
+
+  <h1>Welcome to My Website</h1>
+
+  <p>This is a simple HTML page example.</p>
+
+  <img src="image.jpg" alt="Sample Image" width="200">
+
+  <ul>
+    <li>Home</li>
+    <li>About</li>
+    <li>Contact</li>
+  </ul>
+
+  <a href="https://example.com">Visit Link</a>
+
+</body>
+</html>
+</div>
+    <div class="card">
+        CSS Styling
+    <p>body {<br>
+  margin: 0;<br>
+  padding: 0;<br>
+  font-family: Arial;<br>
+  background: #f2f2f2;<br>
+}<br>
+
+h1 {<br>
+  color: #333;<br>
+  text-align: center;<br>
+}<br>
+
+p {<br>
+  font-size: 18px;<br>
+  color: #555;<br>
+}<br>
+
+ul li {<br>
+  list-style: none;<br>
+  padding: 8px;<br>
+}<br>
+
+a {<br>
+  text-decoration: none;<br>
+  color: blue;<br>
+}</p>
+</div>
+    <div class="card">JavaScript Programming
+    <p>class AddNumbers {<br>
+    public static void main(String[] args<br>
+        int a = 10<br>
+        int b = 20<br>
+
+        int sum = a + b<br>
+
+        System.out.println("First Number: " + a<br>
+        System.out.println("Second Number: " + b<br>
+        System.out.println("Sum = " + sum<br>
+<br>
+}</p>
+</div>
+    <div class="card">Python Coding
+    <p>
+        num = int(input("Enter a number<br>
+
+if num % 2 == 0<br>
+    print(num, "is Even<br>
+else<br>
+    print(num, "is Odd<br>
+    
+    </p></div>
+    <div class="card">SQL Databases
+    <p>
+        -- Create <br>
+CREATE DATABASE School;<br>
+
+-- Use <br>
+USE School;<br>
+
+-- Create <br>
+CREATE TABLE Students;<br>
+    id INT PRIMARY KEY;<br>
+    name VARCHAR(50);<br>
+    age INT,<br>
+    grade VARCHAR(10);<br>
+);<br>
+
+-- Insert Data<br>
+INSERT INTO Students VALUES (1, 'Varun', 20, 'A');<br>
+INSERT INTO Students VALUES (2, 'Rahul', 21, 'B');<br>
+
+-- Update Data<br>
+UPDATE Students SET grade = 'A+' WHERE id = 2;<br>
+<br>
+-- Delete Data<br>
+DELETE FROM Students WHERE id = 1;<br>
+
+-- Select Data<br>
+SELECT * FROM Students;<br>
+
+    </p></div>
+  </div>
+
+
+  <h2>Why Learn Coding?</h2>
+  <div class="features">
+    <div class="feature">High-Paying Jobs</div>
+    <div class="feature">Work From Anywhere</div>
+    <div class="feature">Build Real Projects</div>
+    <div class="feature">Future-Proof Skill</div>
+  </div>
+
+
+</section>
+
+<!-- PYTHON PAGE -->
+<section id="python">
+  <div class="card">
+    <h2>Python Complete Tutorial</h2>
+
+
+    <h3>1. Python Topics</h3>
+    <div class="code">
+
+python Important Topics (Beginner to Advanced)
+
+1. Basics of Python
+Variables & Data Types
+
+Input / Output
+
+Operators (Arithmetic, Logical, Comparison, Bitwise)
+
+Comments
+
+Type Conversion
+
+2. Control Flow
+if, elif, else
+
+Loops: for, while
+
+Loop Control: break, continue, pass
+
+range() function
+
+3. Data Structures
+Built-in
+Lists
+
+Tuples
+
+Sets
+
+Dictionaries
+
+Strings and their methods
+
+Important Concepts
+Indexing
+
+Slicing
+
+Iteration
+
+Nesting
+
+Mutability vs. Immutability
+
+4. Functions
+Defining & Calling Functions
+
+Default Parameters
+
+Keyword Arguments
+
+*args and **kwargs
+
+Scope (local, global)
+
+Lambda Functions
+
+Recursion
+
+5. Object-Oriented Programming (OOP)
+Class & Object
+
+Constructor (__init__)
+
+Methods (Instance, Static, Class)
+
+Inheritance
+
+Polymorphism
+
+Encapsulation
+
+Abstraction
+
+Magic Methods (__str__, __len__, etc.)
+
+6. File Handling
+Open / Read / Write Files
+
+File modes (r, w, a, rb, etc.)
+
+with statement
+
+Handling CSV & JSON
+
+7. Exception Handling
+Try, Except
+
+Finally
+
+Else
+
+Custom Exceptions
+
+8. Modules & Packages
+Importing Modules
+
+Creating Modules
+
+Standard Library Modules
+
+math
+
+random
+
+datetime
+
+os & sys
+
+json
+
+9. Advanced Python Concepts
+List Comprehension
+
+Dictionary & Set Comprehension
+
+Generators (yield)
+
+Iterators
+
+Decorators
+
+Virtual Environment (venv)
+
+10. Python for Data Handling
+Numpy (arrays, operations)
+
+Pandas (DataFrame, Series, merging, filtering)
+
+Matplotlib / Seaborn (charts)
+
+11. API & Web Programming
+HTTP Requests (requests module)
+
+Web Scraping (BeautifulSoup)
+
+Flask / Django basics
+
+12. Database Handling
+Connecting Python with MySQL / SQLite
+
+CRUD operations
+
+Basic SQL with Python
+
+13. Python Interview Topics
+Time Complexity
+
+Common Coding Questions
+
+String manipulation
+
+Pattern problems
+
+Searching & Sorting
+
+Recursion interview puzzles
+    </div>
+    <h3>2. Variables & Data Types</h3>
+    <div class="code">name = "Sahil"
+age = 20
+print(name, age)</div>
+
+    <h3>3. Loops</h3>
+    <b>For Loop</b>
+    <div class="code">for i in range(1, 6):
+    print(i)</div>
+
+    <h3>4. Functions</h3>
+    <div class="code">def add(a, b):
+    return a + b
+print(add(5, 3))</div>
+
+    <h3>5. OOP Concepts</h3>
+    <b>Class & Object</b>
+    <div class="code">class Student:
+    def __init__(self, name):
+        self.name = name
+s1 = Student("Varun")
+print(s1.name)</div>
+
+    <h3>6. File Handling</h3>
+    <div class="code">with open("data.txt", "w") as f:
+    f.write("Hello File")</div>
+  </div>
+  <div class="code">age = 18
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")</div>
+    
+</section>
+
+<!-- JAVA FULL PAGE -->
+<section id="java">
+  <div class="card">
+    <h2>Java Complete Tutorial</h2>
+    <p>Java is a powerful OOP language used for Android, backend and enterprise apps.</p>
+
+  }
+}</div>
+    <h3> JAVA PROGRAMMING</h3>
+    <div class="code">
+
+Java Important Topics
+
+1. Java Basics
+History of Java
+
+Features of Java (Platform Independent, OOPS, Robust)
+
+JVM, JRE, JDK
+
+Java Program Structure
+
+Data Types & Variables
+
+Type Casting
+
+Operators
+
+2. Control Statements
+if, else, else if
+
+switch
+
+Loops → for, while, do-while
+
+Jump Statements → break, continue
+
+3. Arrays & Strings
+1D Array
+
+2D Array
+
+Array Methods
+
+String class & its methods
+
+StringBuffer & StringBuilder
+
+4. Object-Oriented Programming (OOP)
+Class & Object
+
+Constructor
+
+Types of Constructors
+
+Inheritance
+
+Polymorphism (Method Overloading & Overriding)
+
+Abstraction (Abstract Class, Interface)
+
+Encapsulation
+
+this and super keyword
+
+5. Important OOP Features
+Static keyword
+
+Final keyword
+
+Access Modifiers (public, private, protected, default)
+
+Packages
+
+Nested Classes
+
+6. Exception Handling
+try, catch, finally
+
+Multiple catch blocks
+
+Custom Exceptions
+
+Throw vs Throws
+
+7. File Handling
+Reading files
+
+Writing files
+
+File, FileWriter, BufferedReader, etc.
+
+8. Collections Framework
+List → ArrayList, LinkedList
+
+Set → HashSet, TreeSet
+
+Map → HashMap, TreeMap
+
+Iterator & ListIterator
+
+9. Multithreading
+Thread class
+
+Runnable interface
+
+Thread lifecycle
+
+Synchronization
+
+Inter-thread communication
+
+10. Java Input/Output (I/O)
+Streams
+
+BufferedInputStream / BufferedOutputStream
+
+Serialization & Deserialization
+
+11. JDBC (Database in Java)
+Connecting Java with MySQL
+
+DriverManager
+
+Statement & PreparedStatement
+
+CRUD operations
+
+12. Advanced Java Topics
+Lambda Expressions
+
+Functional Interfaces
+
+Stream API
+
+Generics
+
+Java 8 Features
+
+Enum
+
+Annotations
+}</div>
+    <h3>1. Introduction Program</h3>
+    <div class="code">class Hello {
+  public static void main(String[] args) {
+    System.out.println("Hello Java!");
+  }
+}</div>
+
+    <h3>2. Variables & Data Types</h3>
+    <div class="code">int age = 20;
+String name = "Varun";
+double marks = 85.6;
+System.out.println(age + " " + name);</div>
+
+    <h3>3. If–Else Condition</h3>
+    <div class="code">int age = 18;
+if(age >= 18){
+    System.out.println("Adult");
+}else{
+    System.out.println("Minor");
+}</div>
+
+    <h3>4. Loops</h3>
+    <b>For Loop</b>
+    <div class="code">for(int i = 1; i <= 5; i++){
+    System.out.println(i);
+}</div>
+
+    <b>While Loop</b>
+    <div class="code">int i = 1;
+while(i <= 5){
+    System.out.println(i);
+    i++;
+}</div>
+
+    <h3>5. Functions (Methods)</h3>
+    <div class="code">class Main {
+  static int add(int a, int b){
+    return a + b;
+  }
+  public static void main(String[] args){
+    System.out.println(add(5,3));
+  }
+}</div>
+
+    <h3>6. OOP Concepts</h3>
+
+    <b>Class & Object</b>
+    <div class="code">class Student {
+  String name;
+  int age;
+}
+class Main {
+  public static void main(String[] args){
+    Student s = new Student();
+    s.name = "Varun";
+    s.age = 20;
+    System.out.println(s.name);
+  }
+}</div>
+
+    <b>Constructor</b>
+    <div class="code">class Student {
+  Student(){
+    System.out.println("Constructor called");
+  }
+}</div>
+
+    <b>Inheritance</b>
+    <div class="code">class A {
+  void show(){
+    System.out.println("Class A");
+  }
+}
+class B extends A {}
+class Main {
+  public static void main(String[] args){
+    B obj = new B();
+    obj.show();
+  }
+}</div>
+
+    <h3>7. Exception Handling</h3>
+    <div class="code">try {
+  int a = 5/0;
+} catch(Exception e){
+  System.out.println("Error: " + e);
+}</div>
+
+    <h3>8. File Handling</h3>
+    <b>Write File</b>
+<div class="code">import java.io.FileWriter;
+class Main {
+  public static void main(String[] args){
+    try {
+      FileWriter fw = new FileWriter("data.txt");
+      fw.write("Hello File");
+      fw.close();
+    } catch(Exception e){
+      System.out.println(e);
+    }
+  }
+}</div>
+
+    <b>Read File</b>
+<div class="code">import java.io.FileReader;
+class Main {
+  public static void main(String[] args){
+    try {
+      FileReader fr = new FileReader("data.txt");
+      int c;
+      while((c = fr.read()) != -1){
+        System.out.print((char)c);
+      }
+      fr.close();
+    } catch(Exception e){
+      System.out.println(e);
+    }
+  }
+}</div>
+
+  </div>
+</section>
+
+<!-- DEPARTMENTS -->
+<section id="departments">
+  <div class="card">
+    <h2>Departments</h2>
+    <ul>
+      <li>Computer Science</li>
+      <li>Information Technology</li>
+      <li>Artificial Intelligence</li>
+      <li>Cyber Security</li>
+    </ul>
+  </div>
+</section>
+<footer>
+  <p>© 2025 CodeMaster — THANKS FOR VISIT THIS TECHNICAL KNOWLEDGE SITE.</p>
+</footer>
+
+
+<script>
+function showPage(pageId) {
+  document.querySelectorAll("section").forEach(sec => sec.style.display = "none");
+  document.getElementById(pageId).style.display = "block";
+}
+</script>
+
+</body>
+</html>
